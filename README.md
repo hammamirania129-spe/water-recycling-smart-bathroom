@@ -4,6 +4,7 @@ Mini projet réalisé à l'**ISET Charguia**.
 Système intelligent qui **réutilise l'eau du lavabo** pour alimenter la chasse d'eau des toilettes, afin de réduire la consommation d'eau potable.
 
 ## 👥 Équipe
+- Rania Hammami 
 - Douaa Medimagh
 - Mohamed Aziz Aloui
 - Skander Mhadhbi
