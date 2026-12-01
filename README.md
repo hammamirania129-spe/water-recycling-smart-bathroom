@@ -70,7 +70,3 @@ Circuit Wokwi : [ouvrir la simulation](https://wokwi.com/projects/48115656552188
 ## 🎥 Démo
 Vidéo de démonstration et présentation du projet sur LinkedIn : [voir le post](https://www.linkedin.com/feed/update/urn:li:activity:7532440084873154560/)
 
-## ⚠️ Limites et perspectives
-- L'application Flutter fonctionne actuellement en **mode simulation** (données générées dans l'app, non reliée à l'Arduino).
-- L'alimentation de secours par le réseau **SONEDE** (vanne automatique) n'est pas implémentée dans le code Arduino actuel.
-- Perspectives : liaison Arduino ↔ application (Bluetooth / Wi-Fi avec ESP32), capteur de fuite réel, électrovanne de secours.
